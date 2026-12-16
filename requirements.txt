@@ -1,2 +1,2 @@
 dirigera==1.6.1
-prometheus-client==0.26.0
+prometheus-client==0.27.0
