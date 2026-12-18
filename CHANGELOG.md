@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.1 (2026-12-18)
+
+## What's Changed
+* chore(deps): update dependency ruff to v0.17.6 by @renovate[bot] in https://github.com/Yornik/dirigera-exporter/pull/40
+* chore(deps): update dependency ruff to v0.17.7 by @renovate[bot] in https://github.com/Yornik/dirigera-exporter/pull/42
+* chore(deps): update dependency prometheus-client to v0.27.0 by @renovate[bot] in https://github.com/Yornik/dirigera-exporter/pull/43
+* chore(deps): update dependency ruff to v0.17.8 by @renovate[bot] in https://github.com/Yornik/dirigera-exporter/pull/44
+
+
+**Full Changelog**: https://github.com/Yornik/dirigera-exporter/compare/v0.6.0...v0.6.1
+
 ## 0.6.0 (2026-11-17)
 
 ## What's Changed
